@@ -32,7 +32,7 @@ systemManager.registerSystem(MySystem())
 
 ## Docs
 
-https://developers.meta.com/horizon/llmstxt/documentation/spatial-sdk/llms.txt/
+https://developers.meta.com/vr/llmstxt/documentation/spatial-sdk/llms.txt/
 
 ## Meta Spatial Editor
 Meta Spatial Editor is a spatial composition tool for Spatial SDK. Import, organize, and transform your assets into visual compositions and export them into Spatial SDK projects.
@@ -48,9 +48,9 @@ Check if mse-agent exists at one of these paths:
  - Linux: `<package-root>/mse-agent` (`<package-root>` is wherever you extracted the downloaded package)
 
 If not found, download and install Meta Spatial Editor:
- - Mac: https://developers.meta.com/horizon/downloads/package/meta-spatial-editor-for-mac/
- - Windows: https://developers.meta.com/horizon/downloads/package/meta-spatial-editor-for-windows/
- - Linux (headless CLI only): https://developers.meta.com/horizon/downloads/package/meta-spatial-editor-cli-for-linux/
+ - Mac: https://developers.meta.com/vr/downloads/package/meta-spatial-editor-for-mac/
+ - Windows: https://developers.meta.com/vr/downloads/package/meta-spatial-editor-for-windows/
+ - Linux (headless CLI only): https://developers.meta.com/vr/downloads/package/meta-spatial-editor-cli-for-linux/
 ### 2. Launch the editor
 
 You can launch the editor in one of two ways:

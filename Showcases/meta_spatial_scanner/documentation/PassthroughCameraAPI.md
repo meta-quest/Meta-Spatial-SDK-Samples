@@ -1,6 +1,6 @@
 # Passthrough Camera API
 
-This app utilizes the Meta Quest front-facing cameras, accessed through the Spatial SDK [Passthrough Camera API](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-pca-overview), as a core part of the app code architecture. A wrapper class called `CameraController` has been created for this access, which, along with its dependencies, can be easily adopted into other applications.
+This app utilizes the Meta Quest front-facing cameras, accessed through the Spatial SDK [Passthrough Camera API](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-pca-overview), as a core part of the app code architecture. A wrapper class called `CameraController` has been created for this access, which, along with its dependencies, can be easily adopted into other applications.
 
 ```
 objectdetection/camera/enums/CameraEye.kt
@@ -161,6 +161,6 @@ The second place a `ISurfaceProvider` is used and passed to a `CameraController`
 
 # Opportunities for Growth
 
-In addition to the use cases listed above and implemented in this app, Quest camera access through the [Passthrough Camera API](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-pca-overview) could be used for a multitude of purposes, like capturing photos or videos, applying filters and effects, live streaming, educational experiences, and much more.
+In addition to the use cases listed above and implemented in this app, Quest camera access through the [Passthrough Camera API](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-pca-overview) could be used for a multitude of purposes, like capturing photos or videos, applying filters and effects, live streaming, educational experiences, and much more.
 
 `CameraController` and its dependencies hopefully serve as a starting point for other developers intending to inegrate camera functionality into their applications, or at the least, a demonstration on how the Passthrough Camera API could be accessed and utilized for other purposes.

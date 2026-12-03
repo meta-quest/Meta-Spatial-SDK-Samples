@@ -112,7 +112,7 @@ These filtering methods eliminated the majority of overlapping issues, while sti
 
 # Tracked Object System
 
-The `TrackedObjectSystem`, as illustrated on the diagram above, receives object detection results from the `DetectedObjectCache`, and is responsible for displaying those results to the user. As illustrated on the [Llama vision invocation diagram](media/diagram-3-llama-vision-invocation.png), this custom [ECS System](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-writing-new-system) is also responsible for listening for user input events for selecting a detected object.
+The `TrackedObjectSystem`, as illustrated on the diagram above, receives object detection results from the `DetectedObjectCache`, and is responsible for displaying those results to the user. As illustrated on the [Llama vision invocation diagram](media/diagram-3-llama-vision-invocation.png), this custom [ECS System](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-writing-new-system) is also responsible for listening for user input events for selecting a detected object.
 
 ## Object Pooling
 
@@ -168,7 +168,7 @@ An alternative to the `TrackedObjectSystem` – primarily used for debugging in 
 
 This feature can be enabled by passing `true` for the `spawnCameraViewPanel` parameter of the `ObjectDetectionFeature` constructor. Enabling this also disables the `TrackedObjectSystem` to prevent many overlapping outlines of objects.
 
-> Note that the camera feed displayed on the panel has a slight delay (40-60 ms, as [mentioned in the documentation](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-pca-overview#best-practices)), and can be disorienting or cause motion dizziness after prolonged use. For debugging and testing purposes, and a way to circumvent this issue, it is recommended that the `visibility` property value be set to `gone` on the `CameraView` instance in the `res/layout/ui_camera_view.xml` layout file (which is used on the panel), unless the application use case requires a view into the processed video frames.
+> Note that the camera feed displayed on the panel has a slight delay (40-60 ms, as [mentioned in the documentation](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-pca-overview#best-practices)), and can be disorienting or cause motion dizziness after prolonged use. For debugging and testing purposes, and a way to circumvent this issue, it is recommended that the `visibility` property value be set to `gone` on the `CameraView` instance in the `res/layout/ui_camera_view.xml` layout file (which is used on the panel), unless the application use case requires a view into the processed video frames.
 
 ```xml
 <!-- View group which displays the camera preview view via the CameraController onto a Surface. -->
@@ -183,6 +183,6 @@ This feature can be enabled by passing `true` for the `spawnCameraViewPanel` par
 
 # Adoption
 
-To implement this capability into other Spatial apps, start by adding the custom [Spatial Feature](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-spatialfeature) `ObjectDetectionFeature` and all of its dependencies into your app, and registering it in your main activity in the `registerFeatures()` function. For an example of this, see the function in `activities/MainActivity.kt`.
+To implement this capability into other Spatial apps, start by adding the custom [Spatial Feature](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-spatialfeature) `ObjectDetectionFeature` and all of its dependencies into your app, and registering it in your main activity in the `registerFeatures()` function. For an example of this, see the function in `activities/MainActivity.kt`.
 
 > Note that you must pass references to `ObjectDetectionFeature` constructor callback parameters to receive object detection results, and maintain a reference to the Spatial Feature instance in order to invoke its control functions during app's session – e.g. `scan()`, `pause()`.

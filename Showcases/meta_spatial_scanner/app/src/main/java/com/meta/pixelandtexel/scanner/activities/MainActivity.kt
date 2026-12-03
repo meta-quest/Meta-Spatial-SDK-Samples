@@ -69,9 +69,9 @@ import kotlinx.coroutines.launch
 /**
  * Main entry point for the Quest application. See the README for an in-depth description for how
  * this application functions, and see the official
- * [Meta Spatial SDK documentation](https://developers.meta.com/horizon/develop/spatial-sdk) for how
- * to build Spatial applications, or convert your existing Android application to function in the
- * Quest headset.
+ * [Meta Spatial SDK documentation](https://developers.meta.com/vr/develop/spatial-sdk) for how to
+ * build Spatial applications, or convert your existing Android application to function in the Quest
+ * headset.
  */
 class MainActivity : ActivityCompat.OnRequestPermissionsResultCallback, AppSystemActivity() {
   companion object {

@@ -6,4 +6,4 @@ Each sample subdirectory is a standalone Gradle project with its own `AGENTS.md`
 
 ## Docs
 
-https://developers.meta.com/horizon/llmstxt/documentation/spatial-sdk/llms.txt/
+https://developers.meta.com/vr/llmstxt/documentation/spatial-sdk/llms.txt/

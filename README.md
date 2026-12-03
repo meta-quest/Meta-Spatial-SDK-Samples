@@ -2,7 +2,7 @@
 
 This repository is a collection of code samples and projects that demonstrate
 the capabilities of Meta Spatial SDK.
-[Meta Spatial SDK](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-overview)
+[Meta Spatial SDK](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-overview)
 is a new way to build immersive apps for Meta Horizon OS. Meta Spatial SDK lets
 you combine the rich ecosystem of Android development and the unique
 capabilities of Meta Quest via accessible APIs.
@@ -25,7 +25,7 @@ To try out these sample apps, you will need:
 - Mac or Windows
   - [Android Studio Narwhal (2025.1.1) or newer](https://developer.android.com/studio) — required for Android Gradle Plugin 8.11
   - JDK 17 (bundled with Android Studio; needed separately only if you build from the command line)
-  - [Meta Spatial Editor](https://developers.meta.com/horizon/downloads/spatial-sdk/)
+  - [Meta Spatial Editor](https://developers.meta.com/vr/downloads/spatial-sdk/)
 
 ## Build tooling
 
@@ -65,12 +65,12 @@ Then, to build and run a sample:
 
 - All samples, except **MRUKSample** and **PremiumMediaSample**, require you to
   install
-  [Meta Spatial Editor](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-editor-overview).
+  [Meta Spatial Editor](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-editor-overview).
 - MediaPlayerSample and PremiumMediaSample contain examples of custom shaders,
   which requires the NDK to be installed and set up in _app/build.gradle.kts_
   (ex. `ndkVersion = "27.0.12077973"`)
 - Our samples support our custom OVRMetrics integration
-  - [Download & Enable OVRMetricsTool Steps](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-ovrmetrics)
+  - [Download & Enable OVRMetricsTool Steps](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-ovrmetrics)
 
 ## Samples
 
@@ -103,7 +103,7 @@ We have 13 sample apps, demonstrating various features of Meta Spatial SDK:
 - [SpatialVideoSample](/SpatialVideoSample) shows how to play video with
   spatialized audio.
 - [StarterSample](/StarterSample) is a starter project that is part of
-  [Getting Started](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-helloworld)
+  [Getting Started](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-helloworld)
   with Meta Spatial SDK.
 - [BodyTrackingSample](/BodyTrackingSample) shows how to access body tracking and utilize skeleton joint data.
 - [UISetSample](/UISetSample) shows how to leverage the Meta Horizon OS UI Set to create high-quality, consistent user interfaces.
@@ -114,7 +114,7 @@ We also have a starter app
 contains the boilerplate code of
 [CustomComponentsSample](/CustomComponentsSample). You can download this starter
 app and follow
-[this](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-editor-create-app-content)
+[this](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-editor-create-app-content)
 tutorial to build a LookAt app with Meta Spatial Editor and SDK.
 
 ## Showcases
@@ -134,20 +134,20 @@ repository.
 ## Documentation
 
 The documentation for Meta Spatial SDK can be found
-[here](https://developers.meta.com/horizon/develop/spatial-sdk).
+[here](https://developers.meta.com/vr/develop/spatial-sdk).
 
 ## Release Notes
 
 Find our official release notes
-[here](https://developers.meta.com/horizon/release-notes/?search_key=spatial-sdk).
+[here](https://developers.meta.com/vr/release-notes/?search_key=spatial-sdk).
 
 ## Spatial SDK Gradle Plugin
 
 The samples all include the Spatial SDK Gradle Plugin in their build files. This
 plugin is used for the
-[Spatial Editor integration](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-editor#use-the-spatial-sdk-gradle-plugin)
+[Spatial Editor integration](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-editor#use-the-spatial-sdk-gradle-plugin)
 and for build-related features like
-[custom shaders](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-custom-shaders).
+[custom shaders](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-custom-shaders).
 
 Meta collects telemetry data from the Spatial SDK Gradle Plugin to help improve
 MPT Products. You can read the

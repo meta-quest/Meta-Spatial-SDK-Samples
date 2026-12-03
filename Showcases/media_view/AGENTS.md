@@ -32,4 +32,4 @@ systemManager.registerSystem(MySystem())
 
 ## Docs
 
-https://developers.meta.com/horizon/llmstxt/documentation/spatial-sdk/llms.txt/
+https://developers.meta.com/vr/llmstxt/documentation/spatial-sdk/llms.txt/

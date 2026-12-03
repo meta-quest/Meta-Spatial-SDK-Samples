@@ -4,14 +4,14 @@
 
 ![Meta Spatial Scanner banner](documentation/media/banner.png "Meta Spatial Scanner banner")
 
-**Meta Spatial Scanner** is a mixed reality app designed to showcase some of the features of [Meta's Spatial SDK](https://developers.meta.com/horizon/develop/spatial-sdk/), and demonstrate to developers how to create immersive and engaging apps for the Meta Quest. This app also serves as a starter project which brands or agencies can build upon to showcase new technical capabilities that utilize the headset camera, such as for live streaming, live customer assistance for goods and services, or realtime on-device Computer Vision (CV) analysis of the user's surroundings.
+**Meta Spatial Scanner** is a mixed reality app designed to showcase some of the features of [Meta's Spatial SDK](https://developers.meta.com/vr/develop/spatial-sdk/), and demonstrate to developers how to create immersive and engaging apps for the Meta Quest. This app also serves as a starter project which brands or agencies can build upon to showcase new technical capabilities that utilize the headset camera, such as for live streaming, live customer assistance for goods and services, or realtime on-device Computer Vision (CV) analysis of the user's surroundings.
 
 This app enables you to scan your environment and identify items in your home, as well as access more information about them. Scan your kitchen to learn more about how to properly maintain your new fridge, scan your living room to learn how to troubleshoot connectivity issues on your TV, and scan your new smartphone to understand more about its features and settings.
 
 Some goals of this project include:
 
 - Develop enjoyable experiences that help developers think about new ways to utilize the Spatial SDK.
-- Create an open-source project that demonstrates Spatial SDK's [Passthrough Camera API](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-pca-overview) and helps developers understand how to implement it.
+- Create an open-source project that demonstrates Spatial SDK's [Passthrough Camera API](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-pca-overview) and helps developers understand how to implement it.
 - Provide documentation that helps developers navigate the project and understand the possibilities of Spatial SDK.
 
 This document provides a high-level overview of the application architecture and features, as well as the potential uses of the Spatial SDK Camera Passthrough API.
@@ -22,11 +22,11 @@ This document provides a high-level overview of the application architecture and
 2. **ML Kit Object Tracking** – perform realtime on-device detection and labeling of objects in the user's field-of-view.
 3. **Llama 3.2 11B Vision Invocation** - utilize Meta AI as a cloud service to get more in-depth details of an object detected in the user's surroundings.
 
-More in-depth documentation on the implementation of key features within the app can be found in the official Horizon documentation [here](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-scanner-overview). Some of the implementations in this project are considered proof-of-concept, and may require additional functionality or development before integrating into a production app.
+More in-depth documentation on the implementation of key features within the app can be found in the official Horizon documentation [here](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-scanner-overview). Some of the implementations in this project are considered proof-of-concept, and may require additional functionality or development before integrating into a production app.
 
 ## Performance and Energy Consumption
 
-Note that using the Passthrough Camera API to start a camera session and read video frames incurs a performance and energy consumption hit. To combat that in this app, care was taken to run the camera session and image reading on background threads to prevent stuttering on the main UI thread, and to stop and close the camera session immediately once the user selects a detected object. Make sure to follow the best practices outlined in the [Spatial SDK documentation](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-pca-overview) when utilizing the Passthrough Camera API and on-device video frame image processing – such as by performing CV inference.
+Note that using the Passthrough Camera API to start a camera session and read video frames incurs a performance and energy consumption hit. To combat that in this app, care was taken to run the camera session and image reading on background threads to prevent stuttering on the main UI thread, and to stop and close the camera session immediately once the user selects a detected object. Make sure to follow the best practices outlined in the [Spatial SDK documentation](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-pca-overview) when utilizing the Passthrough Camera API and on-device video frame image processing – such as by performing CV inference.
 
 # Table of Contents
 
@@ -54,7 +54,7 @@ Note that using the Passthrough Camera API to start a camera session and read vi
 
 # Getting Started
 
-Before attempting to load and run this project, please follow the official [getting started](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-editor-create-app-content) documentation for Meta's Spatial SDK, and ensure you are familiar with the Spatial SDK's [framework architecture](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-architecture). Additionally, this app uses Meta's Spatial Editor
+Before attempting to load and run this project, please follow the official [getting started](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-editor-create-app-content) documentation for Meta's Spatial SDK, and ensure you are familiar with the Spatial SDK's [framework architecture](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-architecture). Additionally, this app uses Meta's Spatial Editor
 
 A core part of this application is its ability to invoke Meta's Llama 3.2 11B Vision LLM to learn more information about objects detected in the user's surroundings. In order to build and run this application, the steps outlined below should be followed to ensure Llama invocation functions correctly.
 
@@ -158,7 +158,7 @@ Another notable code package is the `services` package. It contains classes and 
 
 ## Main Scene Composition
 
-This project utilizes the Meta [Spatial Editor](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-editor-overview/) for scene composition. The main scene – located at `app/scenes/Main.metaspatial` – is loaded at app start, and contains the following objects:
+This project utilizes the Meta [Spatial Editor](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-editor-overview/) for scene composition. The main scene – located at `app/scenes/Main.metaspatial` – is loaded at app start, and contains the following objects:
 
 - **Fridge** – a 3D model of a refrigerator, including PBR materials and two skeletal animations. One of the three "curated" objects, which is displayed when the user detects an object of this type in their surroundings.
 - **TV** – a 3D model of a flatscreen television, including PBR materials and two skeletal animations. One of the three "curated" objects, which is displayed when the user detects an object of this type in their surroundings.
@@ -177,7 +177,7 @@ The core experience for users of this app is the ability to scan your surroundin
 2. [ML Kit Object Tracking](documentation/MLKitObjectTracking.md)
 3. [Llama 3.2 11B Vision Invocation](documentation/LlamaVisionInvocation.md)
 
-The first two are encapsulated into a single package for ease of adoption into other projects (more on that [here](#app-architecture)), and can both be easily integrated into other Spatial applications by registering an instance of the `ObjectDetectionFeature`, a custom [SpatialFeature](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-spatialfeature), in your main activity.
+The first two are encapsulated into a single package for ease of adoption into other projects (more on that [here](#app-architecture)), and can both be easily integrated into other Spatial applications by registering an instance of the `ObjectDetectionFeature`, a custom [SpatialFeature](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-spatialfeature), in your main activity.
 
 The following diagram illustrates the execution of the processes listed above, and how they interact with each other. Follow the links in the list above to learn more about each process individually.
 
@@ -209,13 +209,13 @@ res/xml/objects.xml
 
 ### Interaction SDK
 
-The [Interaction SDK (ISDK)](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-isdk-overview) is a feature of the Spatial SDK which brings additional touch and manipulation control to users. This feature is integrated into this app, and provides an easy way for users to move and interact with panels and 3D objects. More can be read about this feature in the official documentation.
+The [Interaction SDK (ISDK)](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-isdk-overview) is a feature of the Spatial SDK which brings additional touch and manipulation control to users. This feature is integrated into this app, and provides an easy way for users to move and interact with panels and 3D objects. More can be read about this feature in the official documentation.
 
 ![ISDK](documentation/media/isdk-interaction.gif "ISDK")
 
 ### Wrist-Attached Controls
 
-An essential part of the target user experience of this app is the ease at which app controls – such as turning the camera scanning on and off – can be accessed. This could have been accomplished with a controller button that toggles an action menu, or a UI panel that was tethered to the user or fixed in their view, but these solutions have limitations. Instead, a custom [Entity Component System (ECS)](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-ecs) component and system were written to anchor panel buttons near the user's wrist position and orientation. This positioning, in conjunction with the ISDK integration which adds touch support to panels, allows users to quickly access app controls and change app state without even pressing any buttons.
+An essential part of the target user experience of this app is the ease at which app controls – such as turning the camera scanning on and off – can be accessed. This could have been accomplished with a controller button that toggles an action menu, or a UI panel that was tethered to the user or fixed in their view, but these solutions have limitations. Instead, a custom [Entity Component System (ECS)](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-ecs) component and system were written to anchor panel buttons near the user's wrist position and orientation. This positioning, in conjunction with the ISDK integration which adds touch support to panels, allows users to quickly access app controls and change app state without even pressing any buttons.
 
 The `WristAttached` component is generic enough that it could be used for other applications, and includes logic to show and hide wrist-attached entities if the user's palm isn't facing their head, or if the user isn't looking at their palm.
 
@@ -252,7 +252,7 @@ In addition to timed and triggered tip panels, a Help screen with guidance on ho
 
 ### Custom Shaders
 
-In addition to the built-in PBR materials, the Spatial SDK supports [custom written shaders](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-custom-shaders). This app uses two custom shaders – `customPanel` and `9slice` – which are compiled and loaded into the app at runtime.
+In addition to the built-in PBR materials, the Spatial SDK supports [custom written shaders](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-custom-shaders). This app uses two custom shaders – `customPanel` and `9slice` – which are compiled and loaded into the app at runtime.
 
 The `customPanel` shader is included simply as an example of how you could apply a custom shader to your panel to alter its final look and feel. The shader currently doesn't render the panel any differently than the built-in panel shader. It is referenced in MainActivity, and is being used to render the WelcomeScreen panel by setting `effectShader = "customPanel.frag"` on the PanelRegistration config. Other applications could implement this feature to alter the exposure, tonemapping, or tint of their panels.
 
@@ -272,7 +272,7 @@ app/src/shaders/customPanel.frag
 
 # Dependencies
 
-- [Meta's Spatial SDK](https://developers.meta.com/horizon/develop/spatial-sdk/)
+- [Meta's Spatial SDK](https://developers.meta.com/vr/develop/spatial-sdk/)
 - Meta Spatial UI Set – for Jetpack Compose UI styling and Horizon OS icons and typography.
 - [Google ML Kit Object Detection Vision API](https://developers.google.com/ml-kit/vision/object-detection) – for on-device object detection and tracking in the device live camera feed.
   - (optional) [Google Mediapipe](https://ai.google.dev/edge/mediapipe/solutions/vision/object_detector) can be used in place of ML Kit for object detection, but this implementation currently does not support persistent tracking across video frames.

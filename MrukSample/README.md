@@ -6,7 +6,7 @@ The MRUK sample shows how to build an immersive experience influenced by the phy
 
 ## Highlighted feature
 
-The MRUK Sample uses [Mixed Reality Utility Kit](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-mruk) to enable the user to interact with their physical surroundings. It shows best practices for requesting permission to access scene mode, retrieving scene data from the device, and interacting with the meshes that represent the physical world.
+The MRUK Sample uses [Mixed Reality Utility Kit](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-mruk) to enable the user to interact with their physical surroundings. It shows best practices for requesting permission to access scene mode, retrieving scene data from the device, and interacting with the meshes that represent the physical world.
 
 ## Sample Experiences
 

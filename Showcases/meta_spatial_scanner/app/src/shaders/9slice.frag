@@ -3,7 +3,7 @@
  * (https://en.wikipedia.org/wiki/9-slice_scaling).
  *
  * Learn more about using custom shader with Meta's Spatial SDK here:
- * https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-custom-shaders
+ * https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-custom-shaders
  */
 
 #version 400

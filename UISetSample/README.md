@@ -10,7 +10,7 @@ This repository contains a sample project demonstrating how the Meta Spatial SDK
 
 For detailed information on the UI Set library, please refer to the main documentation entry point:
 
-**[Meta Horizon OS UI Set Overview](https://developers.meta.com/horizon/documentation/spatial-sdk/spatial-sdk-ui-overview)**
+**[Meta Horizon OS UI Set Overview](https://developers.meta.com/vr/documentation/spatial-sdk/spatial-sdk-ui-overview)**
 
 ## License
 
