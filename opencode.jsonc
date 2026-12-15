@@ -4,14 +4,16 @@
     "AGENTS.md"
   ],
   "mcp": {
-    "hzdb": {
+    "metavr": {
       "type": "local",
       "command": [
         "npx",
         "-y",
-        "@meta-quest/hzdb",
+        "metavr@latest",
         "mcp",
-        "server"
+        "server",
+        "--referrer",
+        "sample_meta_spatial_sdk_samples"
       ],
       "enabled": true
     }
