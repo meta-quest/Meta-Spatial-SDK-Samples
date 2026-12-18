@@ -102,7 +102,7 @@ This streaming functionality was built as a proof-of-concept, and can be run on-
 ```xml
 <activity
     android:name="com.meta.pixelandtexel.scanner.activities.MainActivity"
-    android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|uiMode"
+    android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|uiMode"
     android:excludeFromRecents="false"
     android:exported="true"
     android:launchMode="singleTask"
@@ -112,7 +112,7 @@ This streaming functionality was built as a proof-of-concept, and can be run on-
 
 <activity
     android:name="com.meta.pixelandtexel.scanner.activities.LiveStreamingActivity"
-    android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|uiMode"
+    android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|uiMode"
     android:excludeFromRecents="false"
     android:exported="true"
     android:launchMode="singleTask"
