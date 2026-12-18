@@ -78,7 +78,7 @@
 
         <activity
       android:name=".activities.MainActivity"
-      android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|uiMode"
+      android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|uiMode"
       android:excludeFromRecents="true"
       android:exported="true"
       android:launchMode="singleTask"

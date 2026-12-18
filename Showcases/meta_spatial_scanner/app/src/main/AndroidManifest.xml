@@ -103,7 +103,7 @@
 
         <activity
       android:name="com.meta.pixelandtexel.scanner.activities.MainActivity"
-      android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|uiMode"
+      android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|uiMode"
       android:excludeFromRecents="false"
       android:exported="true"
       android:launchMode="singleTask"
@@ -119,7 +119,7 @@
 
         <activity
       android:name="com.meta.pixelandtexel.scanner.activities.LiveStreamingActivity"
-      android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|uiMode"
+      android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|uiMode"
       android:excludeFromRecents="false"
       android:exported="true"
       android:launchMode="singleTask"

@@ -65,7 +65,7 @@
         <activity
       android:name=".ImmersiveActivity"
       android:screenOrientation="landscape"
-      android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|uiMode"
+      android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|uiMode"
       android:excludeFromRecents="false"
       android:exported="true"
       android:launchMode="singleTask"
